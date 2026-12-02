@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VOIDLIGHT — a neon arcade shooter</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: #05060f;
+    overflow: hidden;
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  }
+  #stage {
+    position: fixed;
+    inset: 0;
+    display: block;
+    cursor: crosshair;
+    touch-action: none;
+  }
+  #hint {
+    position: fixed;
+    left: 50%;
+    bottom: 10px;
+    transform: translateX(-50%);
+    color: #5a6b8c;
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    user-select: none;
+    pointer-events: none;
+    white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<noscript><p style="color:#cfe3ff;text-align:center;margin-top:40vh">VOIDLIGHT needs JavaScript to play.</p></noscript>
+<canvas id="stage" width="1280" height="720"></canvas>
+<div id="hint">Move: mouse or WASD / arrows &middot; Fire: automatic &middot; Focus: hold Shift &middot; Pause: P &middot; Mute: M</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
